@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 294" width="1000" height="294" role="img" aria-label="Recent public GitHub activity for LUCIFERO-beep">
+<defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d1b2e"/><stop offset="1" stop-color="#070d18"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5fd8ff"/><stop offset="1" stop-color="#2b6cff"/></linearGradient>
+    <radialGradient id="glow" cx="0.12" cy="0" r="0.75"><stop offset="0" stop-color="#5fd8ff" stop-opacity="0.14"/><stop offset="1" stop-color="#5fd8ff" stop-opacity="0"/></radialGradient>
+  </defs>
+<rect x="0.5" y="0.5" width="999" height="293" rx="18" fill="url(#bg)" stroke="#1b3550"/>
+<rect x="0.5" y="0.5" width="999" height="78" rx="18" fill="url(#glow)"/>
+<rect x="0.5" y="0.5" width="999" height="1" fill="url(#accent)" opacity="0.55"/>
+<circle cx="28" cy="30" r="5" fill="#5fd8ff"><animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite"/></circle>
+<text x="42" y="35" font-family="ui-monospace, 'JetBrains Mono', 'SF Mono', Consolas, monospace" font-size="14" font-weight="700" letter-spacing="2.2" fill="#e6f3ff">RECENT ACTIVITY</text>
+<text x="230" y="35" font-family="ui-monospace, 'JetBrains Mono', 'SF Mono', Consolas, monospace" font-size="12" fill="#7fa7c7">// public events feed</text>
+<text x="974" y="35" text-anchor="end" font-family="ui-monospace, 'JetBrains Mono', 'SF Mono', Consolas, monospace" font-size="13" fill="#5fd8ff">LUCIFERO-beep</text>
+<text x="974" y="55" text-anchor="end" font-family="ui-monospace, 'JetBrains Mono', 'SF Mono', Consolas, monospace" font-size="11" fill="#7fa7c7">github.com/LUCIFERO-beep?tab=overview</text>
+<line x1="20" y1="70" x2="980" y2="70" stroke="#1b3550" stroke-dasharray="3 5" opacity="0.7"/>
+<line x1="34" y1="96" x2="34" y2="250" stroke="#1b3550" stroke-width="2"/>
+<circle cx="34" cy="100" r="5" fill="#0a1220" stroke="#8be9a8" stroke-width="2.4"/>
+<text x="56" y="104" font-family="'Segoe UI', 'Inter', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#e6f3ff">Released v1.8.0 in LUCIFERO-beep/jarvis</text>
+<text x="56" y="122" font-family="ui-monospace, 'JetBrains Mono', 'SF Mono', Consolas, monospace" font-size="11.5" fill="#7fa7c7">J.A.R.V.I.S v1.8.0 · 18 min ago</text>
+<rect x="914" y="93" width="60" height="20" rx="10" fill="#8be9a8" fill-opacity="0.1" stroke="#8be9a8" stroke-opacity="0.45"/>
+<text x="944" y="107" text-anchor="middle" font-family="ui-monospace, 'JetBrains Mono', 'SF Mono', Consolas, monospace" font-size="10" letter-spacing="1.1" fill="#8be9a8">RELEASE</text>
+<line x1="56" y1="127" x2="974" y2="127" stroke="#1b3550" stroke-opacity="0.55" stroke-dasharray="2 6"/>
+<circle cx="34" cy="144" r="5" fill="#0a1220" stroke="#5fd8ff" stroke-width="2.4"/>
+<text x="56" y="148" font-family="'Segoe UI', 'Inter', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#e6f3ff">Pushed 1 commit to LUCIFERO-beep/hackdeck</text>
+<text x="56" y="166" font-family="ui-monospace, 'JetBrains Mono', 'SF Mono', Consolas, monospace" font-size="11.5" fill="#7fa7c7">branch main · 4 days ago</text>
+<rect x="914" y="137" width="60" height="20" rx="10" fill="#5fd8ff" fill-opacity="0.1" stroke="#5fd8ff" stroke-opacity="0.45"/>
+<text x="944" y="151" text-anchor="middle" font-family="ui-monospace, 'JetBrains Mono', 'SF Mono', Consolas, monospace" font-size="10" letter-spacing="1.1" fill="#5fd8ff">PUSH</text>
+<line x1="56" y1="171" x2="974" y2="171" stroke="#1b3550" stroke-opacity="0.55" stroke-dasharray="2 6"/>
+<circle cx="34" cy="188" r="5" fill="#0a1220" stroke="#8be9a8" stroke-width="2.4"/>
+<text x="56" y="192" font-family="'Segoe UI', 'Inter', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#e6f3ff">Released v0.1.0 in LUCIFERO-beep/hackdeck</text>
+<text x="56" y="210" font-family="ui-monospace, 'JetBrains Mono', 'SF Mono', Consolas, monospace" font-size="11.5" fill="#7fa7c7">HackDeck 0.1.0 · 4 days ago</text>
+<rect x="914" y="181" width="60" height="20" rx="10" fill="#8be9a8" fill-opacity="0.1" stroke="#8be9a8" stroke-opacity="0.45"/>
+<text x="944" y="195" text-anchor="middle" font-family="ui-monospace, 'JetBrains Mono', 'SF Mono', Consolas, monospace" font-size="10" letter-spacing="1.1" fill="#8be9a8">RELEASE</text>
+<line x1="56" y1="215" x2="974" y2="215" stroke="#1b3550" stroke-opacity="0.55" stroke-dasharray="2 6"/>
+<circle cx="34" cy="232" r="5" fill="#0a1220" stroke="#5fd8ff" stroke-width="2.4"/>
+<text x="56" y="236" font-family="'Segoe UI', 'Inter', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#e6f3ff">Created branch main in LUCIFERO-beep/hackdeck</text>
+<text x="56" y="254" font-family="ui-monospace, 'JetBrains Mono', 'SF Mono', Consolas, monospace" font-size="11.5" fill="#7fa7c7">repository event · 5 days ago</text>
+<rect x="914" y="225" width="60" height="20" rx="10" fill="#5fd8ff" fill-opacity="0.1" stroke="#5fd8ff" stroke-opacity="0.45"/>
+<text x="944" y="239" text-anchor="middle" font-family="ui-monospace, 'JetBrains Mono', 'SF Mono', Consolas, monospace" font-size="10" letter-spacing="1.1" fill="#5fd8ff">CREATE</text>
+</svg>

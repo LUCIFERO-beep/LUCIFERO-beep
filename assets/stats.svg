@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 195" width="520" height="195" role="img" aria-label="GitHub stats for LUCIFERO-beep">
+<defs>
+      <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d1b2e"/><stop offset="1" stop-color="#070d18"/></linearGradient>
+      <radialGradient id="glow" cx="0.15" cy="0" r="0.8"><stop offset="0" stop-color="#5fd8ff" stop-opacity="0.16"/><stop offset="1" stop-color="#5fd8ff" stop-opacity="0"/></radialGradient>
+    </defs>
+<rect x="0.5" y="0.5" width="519" height="194" rx="18" fill="url(#bg)" stroke="#1b3550"/>
+<rect x="0.5" y="0.5" width="519" height="194" rx="18" fill="url(#glow)"/>
+<rect x="0.5" y="0.5" width="519" height="1" fill="#5fd8ff" opacity="0.55"/>
+<circle cx="28" cy="31" r="5" fill="#5fd8ff"><animate attributeName="opacity" values="1;0.35;1" dur="2.6s" repeatCount="indefinite"/></circle>
+<text x="42" y="36" font-family="ui-monospace, 'JetBrains Mono', 'SF Mono', Consolas, monospace" font-size="14" font-weight="700" letter-spacing="2.2" fill="#e6f3ff">GITHUB STATS</text>
+<text x="188" y="36" font-family="ui-monospace, 'JetBrains Mono', 'SF Mono', Consolas, monospace" font-size="12" fill="#7fa7c7">// live snapshot</text>
+<text x="494" y="36" text-anchor="end" font-family="ui-monospace, 'JetBrains Mono', 'SF Mono', Consolas, monospace" font-size="12.5" fill="#5fd8ff">@LUCIFERO-beep</text>
+<line x1="20" y1="54" x2="500" y2="54" stroke="#1b3550" stroke-dasharray="3 5" opacity="0.7"/>
+<rect x="24" y="66" width="228" height="52" rx="9" fill="#091321" stroke="#1b3550" stroke-opacity="0.85"/>
+<rect x="24" y="77" width="3" height="30" rx="1.5" fill="#5fd8ff"/>
+<text x="40" y="87" font-family="ui-monospace, 'JetBrains Mono', 'SF Mono', Consolas, monospace" font-size="9.5" letter-spacing="1.4" fill="#7fa7c7">TOTAL CONTRIBUTIONS</text>
+<text x="40" y="108" font-family="ui-monospace, 'JetBrains Mono', 'SF Mono', Consolas, monospace" font-size="21" font-weight="700" fill="#5fd8ff">5</text>
+<circle cx="234" cy="80" r="2.6" fill="#5fd8ff" opacity="0.75"/>
+<rect x="268" y="66" width="228" height="52" rx="9" fill="#091321" stroke="#1b3550" stroke-opacity="0.85"/>
+<rect x="268" y="77" width="3" height="30" rx="1.5" fill="#8be9a8"/>
+<text x="284" y="87" font-family="ui-monospace, 'JetBrains Mono', 'SF Mono', Consolas, monospace" font-size="9.5" letter-spacing="1.4" fill="#7fa7c7">REPOSITORIES</text>
+<text x="284" y="108" font-family="ui-monospace, 'JetBrains Mono', 'SF Mono', Consolas, monospace" font-size="21" font-weight="700" fill="#8be9a8">3</text>
+<circle cx="478" cy="80" r="2.6" fill="#8be9a8" opacity="0.75"/>
+<rect x="24" y="128" width="228" height="52" rx="9" fill="#091321" stroke="#1b3550" stroke-opacity="0.85"/>
+<rect x="24" y="139" width="3" height="30" rx="1.5" fill="#b69cff"/>
+<text x="40" y="149" font-family="ui-monospace, 'JetBrains Mono', 'SF Mono', Consolas, monospace" font-size="9.5" letter-spacing="1.4" fill="#7fa7c7">ACTIVE DAYS</text>
+<text x="40" y="170" font-family="ui-monospace, 'JetBrains Mono', 'SF Mono', Consolas, monospace" font-size="21" font-weight="700" fill="#b69cff">3</text>
+<circle cx="234" cy="142" r="2.6" fill="#b69cff" opacity="0.75"/>
+<rect x="268" y="128" width="228" height="52" rx="9" fill="#091321" stroke="#1b3550" stroke-opacity="0.85"/>
+<rect x="268" y="139" width="3" height="30" rx="1.5" fill="#ffd27f"/>
+<text x="284" y="149" font-family="ui-monospace, 'JetBrains Mono', 'SF Mono', Consolas, monospace" font-size="9.5" letter-spacing="1.4" fill="#7fa7c7">FOLLOWERS</text>
+<text x="284" y="170" font-family="ui-monospace, 'JetBrains Mono', 'SF Mono', Consolas, monospace" font-size="21" font-weight="700" fill="#ffd27f">0</text>
+<circle cx="478" cy="142" r="2.6" fill="#ffd27f" opacity="0.75"/>
+<text x="24" y="187" font-family="ui-monospace, 'JetBrains Mono', 'SF Mono', Consolas, monospace" font-size="8.5" letter-spacing="1.3" fill="#4f7ea1">SELF-HOSTED SVG · REBUILT DAILY BY GITHUB ACTIONS</text>
+</svg>
