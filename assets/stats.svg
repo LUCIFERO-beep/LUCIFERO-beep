@@ -14,7 +14,7 @@
 <rect x="24" y="66" width="228" height="52" rx="9" fill="#091321" stroke="#1b3550" stroke-opacity="0.85"/>
 <rect x="24" y="77" width="3" height="30" rx="1.5" fill="#5fd8ff"/>
 <text x="40" y="87" font-family="ui-monospace, 'JetBrains Mono', 'SF Mono', Consolas, monospace" font-size="9.5" letter-spacing="1.4" fill="#7fa7c7">TOTAL CONTRIBUTIONS</text>
-<text x="40" y="108" font-family="ui-monospace, 'JetBrains Mono', 'SF Mono', Consolas, monospace" font-size="21" font-weight="700" fill="#5fd8ff">5</text>
+<text x="40" y="108" font-family="ui-monospace, 'JetBrains Mono', 'SF Mono', Consolas, monospace" font-size="21" font-weight="700" fill="#5fd8ff">17</text>
 <circle cx="234" cy="80" r="2.6" fill="#5fd8ff" opacity="0.75"/>
 <rect x="268" y="66" width="228" height="52" rx="9" fill="#091321" stroke="#1b3550" stroke-opacity="0.85"/>
 <rect x="268" y="77" width="3" height="30" rx="1.5" fill="#8be9a8"/>
